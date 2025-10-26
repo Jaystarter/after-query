@@ -1,0 +1,11 @@
+{"date": "2025-01-04", "item": "Widget A", "quantity": "50", "reason": "defective"}
+{"date": "06/01/2025", "item": "Widget B", "quantity": "100"}
+{"date": "2025-01-08", "item": "Widget C", "quantity": "200", "reason": "customer request"}
+{malformed json line here
+{"date": "11/01/2025", "item": "widget e", "quantity": "1,000"}
+{"date": "2025-01-02", "item": "Widget A", "quantity": "10"}
+{"date": "21/01/2025", "item": "Test™ Item", "quantity": 25}
+{"date": "invalid", "item": "Widget X", "quantity": "50"}
+{"date": "2025-02-10", "item": "Widget B", "quantity": "50", "reason": "wrong item"}
+
+

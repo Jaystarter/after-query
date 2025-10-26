@@ -1,0 +1,23 @@
+date,product,qty,price
+2025-01-03,Widget A,100,€9.99
+03/01/2025,  Widget A  ,50,9.99 USD
+1 Jan 2025,Widget B,1200,PLN 12,00
+03-01-2025,widget a,200,10.00
+2025/01/03 07:15,Widget C,1 500,€15.50
+03/01/25 21:30,Widget D,25,20.00
+05/01/2025,Widget E,3 000,25.99
+05/01/2025,WIDGET E,500,25.99
+2025-01-05,Widget E,500,25.99
+10/01/2025,  Product F  ,100,€5.00
+10/01/2025,Product F,100,5.00 USD
+12/01/2025,Widget B,50,12.50
+15/01/2025,Widget A,1,000,€9.99
+20/01/2025,Test™ Item,75,30.00
+20/01/2025,Test™ Item,75,30.00
+25/01/2025,Widget G,10,invalid_price
+30/01/2025,Widget H,not_a_number,50.00
+2025-02-01,Widget A,25,€9.99
+invalid_date,Widget Z,100,10.00
+05/02/2025,Widget B,300,€13.00
+
+

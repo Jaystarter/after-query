@@ -1,0 +1,14 @@
+{"timestamp":"2025-10-01T14:23:45Z","level":"ERROR","message":"Database connection timeout","service":"api","error_code":1001}
+{"timestamp":"2025-10-01T15:30:12-04:00","level":"WARN","message":"Slow query detected: 5.2s","service":"db","query_time":5.2}
+{malformed json line without proper structure
+{"timestamp":"2025-10-01T09:45:00+01:00","level":"ERROR","message":"Authentication failed for user admin","service":"auth"}
+{"timestamp":"2025-10-01T16:45:22-04:00","level":"ERROR","message":"Internal server error in checkout process","service":"api","error_code":5000}
+{"timestamp":"2025-10-01T22:15:30Z","level":"INFO","message":"Cache cleared successfully","service":"cache"
+{"timestamp":"2025-10-01T08:30:00+09:00","level":"ERROR","message":"Failed to connect to external API","service":"integration","error_code":1002}
+{"timestamp":"2025-10-01T11:20:15+01:00","level":"WARN","message":"High memory usage detected: 87%","service":"monitoring"}
+incomplete line without closing brace and timestamp
+{"timestamp":"2025-10-01T19:45:30Z","level":"ERROR","message":"Rate limit exceeded","service":"api","error_code":4290}
+{"timestamp":"2025-10-01T13:15:45-04:00","level":"ERROR","message":"Permission denied for resource","service":"auth","error_code":4030}
+{"timestamp":"2025-10-01T10:15:20Z","level":"WARN","message":"Deprecated API endpoint used","service":"api"}
+{"timestamp":"2025-10-01T20:25:15-04:00","level":"INFO","message":"Backup completed","service":"backup"}
+
